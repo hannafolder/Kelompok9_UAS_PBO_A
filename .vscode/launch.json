@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "App",
+      "request": "launch",
+      "mainClass": "App",
+      "projectName": "Kelompok9-main_c5c0f7c0"
+    },
+    {
+      "type": "java",
+      "name": "U-RIDE (App)",
+      "request": "launch",
+      "mainClass": "App",
+      "projectName": "U-RIDE-Kelompok9-final",
+      "envFile": "${workspaceFolder}/.env",
+      "vmArgs": "--module-path \"${env:PATH_TO_FX}\" --add-modules javafx.controls,javafx.fxml --enable-native-access=javafx.graphics"
+    }
+  ]
+}

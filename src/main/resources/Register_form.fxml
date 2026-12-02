@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.StackPane?>
+
+<StackPane stylesheets="@style.css" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+           fx:controller="main.java.controller.RegisterController" styleClass="login-bg">
+
+    <GridPane alignment="CENTER" hgap="10" vgap="14" styleClass="login-container"
+              maxWidth="440" maxHeight="-Infinity">
+        <padding><Insets top="30" right="30" bottom="30" left="30"/></padding>
+        <columnConstraints>
+            <ColumnConstraints minWidth="100"/>
+            <ColumnConstraints hgrow="ALWAYS"/>
+        </columnConstraints>
+
+        <Label text="Daftar Akun Pelanggan" styleClass="login-title"
+               GridPane.columnSpan="2" GridPane.halignment="CENTER"/>
+
+        <Label text="Nama:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="namaField" promptText="Nama lengkap" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="No. Telepon:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="telpField" promptText="08xxxxxxxxxx" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Username:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="usernameField" promptText="Enter username" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="Password:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <PasswordField fx:id="passwordField" promptText="Enter password" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <Label text="Ulangi Password:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+        <PasswordField fx:id="konfirmasiField" promptText="Ulangi password" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+        <Label text="Password 8-20 karakter: huruf besar, huruf kecil, angka, dan simbol."
+               styleClass="muted" wrapText="true" GridPane.rowIndex="6" GridPane.columnSpan="2"/>
+
+        <Button text="Daftar" onAction="#handleDaftar" styleClass="button-primary"
+                maxWidth="Infinity" GridPane.rowIndex="7" GridPane.columnSpan="2"/>
+        <Button text="Kembali ke Login" onAction="#handleKembali" styleClass="button-secondary"
+                maxWidth="Infinity" GridPane.rowIndex="8" GridPane.columnSpan="2"/>
+
+        <Label fx:id="errorLabel" styleClass="error-text" wrapText="true"
+               GridPane.rowIndex="9" GridPane.columnSpan="2" GridPane.halignment="CENTER"/>
+    </GridPane>
+</StackPane>

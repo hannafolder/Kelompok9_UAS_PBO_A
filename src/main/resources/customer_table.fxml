@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="main.java.controller.CustomerController"
+      styleClass="app-bg" spacing="16">
+    <padding><Insets top="20" right="24" bottom="16" left="24"/></padding>
+
+    <Label text="Manage Customer" styleClass="page-title"/>
+
+    <VBox styleClass="card" spacing="14">
+        <GridPane hgap="14" vgap="12">
+            <Label text="Nama" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+            <TextField fx:id="namaField" promptText="Nama customer" prefWidth="320"
+                       GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+            <Label text="No. Telepon" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+            <TextField fx:id="telpField" promptText="08xxxxxxxxxx" prefWidth="320"
+                       GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+            <Label text="Username" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+            <TextField fx:id="usernameField" promptText="Username login" prefWidth="320"
+                       GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+            <Label text="Password" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+            <PasswordField fx:id="passwordField" promptText="Kosongkan jika password tidak diganti" prefWidth="320"
+                           GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+        </GridPane>
+        <HBox spacing="10">
+            <Button text="Submit" onAction="#handleSubmit" styleClass="btn-green"/>
+            <Button text="Update" onAction="#handleUpdate" styleClass="btn-outline"/>
+            <Button text="Delete" onAction="#handleDelete" styleClass="btn-red"/>
+            <Button text="Kosongkan" onAction="#handleClear" styleClass="btn-grey"/>
+        </HBox>
+    </VBox>
+
+    <VBox styleClass="card" VBox.vgrow="ALWAYS">
+        <TableView fx:id="customerTable" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="80"/>
+                <TableColumn fx:id="colNama" text="Nama" prefWidth="320"/>
+                <TableColumn fx:id="colTelp" text="No. Telepon" prefWidth="200"/>
+                <TableColumn fx:id="colUser" text="Username" prefWidth="200"/>
+            </columns>
+        </TableView>
+    </VBox>
+
+    <Label fx:id="lblStatus" text="" styleClass="status-bar" maxWidth="Infinity"/>
+</VBox>

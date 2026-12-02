@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="main.java.controller.PenjualanTableController"
+      spacing="16"
+      styleClass="app-bg">
+
+    <padding>
+        <Insets top="20" right="24" bottom="16" left="24"/>
+    </padding>
+
+    <Label text="Data Penjualan" styleClass="page-title"/>
+
+    <VBox styleClass="card" spacing="10" VBox.vgrow="ALWAYS">
+
+        <HBox alignment="CENTER_LEFT" spacing="10">
+            <Label text="Daftar Transaksi Penjualan"
+                   styleClass="card-title"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Button text="Refresh"
+                    onAction="#handleRefresh"
+                    styleClass="btn-grey"/>
+        </HBox>
+
+        <TableView fx:id="penjualanTable" VBox.vgrow="ALWAYS">
+
+            <columns>
+                <TableColumn fx:id="colId"
+                             text="ID"
+                             prefWidth="60"/>
+
+                <TableColumn fx:id="colOrderId"
+                             text="Kode Penjualan"
+                             prefWidth="150"/>
+
+                <TableColumn fx:id="colWaktu"
+                             text="Waktu"
+                             prefWidth="100"/>
+
+                <TableColumn fx:id="colCustomer"
+                             text="Customer"
+                             prefWidth="120"/>
+
+                <TableColumn fx:id="colDriver"
+                             text="Driver"
+                             prefWidth="120"/>
+
+                <TableColumn fx:id="colRute"
+                             text="Rute"
+                             prefWidth="220"/>
+
+                <TableColumn fx:id="colMetode"
+                             text="Metode Pembayaran"
+                             prefWidth="150"/>
+            </columns>
+
+        </TableView>
+    </VBox>
+
+    <Label fx:id="lblStatus"
+           text=""
+           styleClass="status-bar"
+           maxWidth="Infinity"/>
+
+</VBox>

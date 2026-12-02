@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+
+<StackPane stylesheets="@style.css" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+           fx:controller="main.java.controller.LoginController" styleClass="login-bg">
+
+    <GridPane alignment="CENTER" hgap="10" vgap="15" styleClass="login-container"
+              maxWidth="420" maxHeight="-Infinity">
+        <padding><Insets top="30" right="30" bottom="30" left="30"/></padding>
+        <columnConstraints>
+            <ColumnConstraints minWidth="80"/>
+            <ColumnConstraints hgrow="ALWAYS"/>
+        </columnConstraints>
+
+        <Label text="Account Login" styleClass="login-title"
+               GridPane.columnSpan="2" GridPane.halignment="CENTER"/>
+
+        <Label text="Sebagai:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <HBox spacing="12" GridPane.rowIndex="1" GridPane.columnIndex="1">
+            <fx:define>
+                <ToggleGroup fx:id="roleGroup"/>
+            </fx:define>
+            <RadioButton fx:id="radioPelanggan" text="Pelanggan" selected="true" toggleGroup="$roleGroup"/>
+            <RadioButton fx:id="radioDriver" text="Driver" toggleGroup="$roleGroup"/>
+            <RadioButton fx:id="radioAdmin" text="Admin" toggleGroup="$roleGroup"/>
+        </HBox>
+
+        <Label text="Username:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="usernameField" promptText="Enter username" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Password:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <PasswordField fx:id="passwordField" promptText="Enter password" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Button text="Sign In" onAction="#handleLogin" styleClass="button-primary"
+                maxWidth="Infinity" GridPane.rowIndex="4" GridPane.columnSpan="2"/>
+
+        <Label fx:id="errorLabel" styleClass="error-text" wrapText="true"
+               GridPane.rowIndex="5" GridPane.columnSpan="2" GridPane.halignment="CENTER"/>
+
+        <HBox spacing="4" alignment="CENTER" GridPane.rowIndex="6" GridPane.columnSpan="2">
+            <Label text="Pelanggan baru?" styleClass="muted"/>
+            <Button text="Daftar akun" onAction="#handleDaftar" styleClass="link-button"/>
+        </HBox>
+    </GridPane>
+</StackPane>

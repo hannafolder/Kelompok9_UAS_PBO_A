@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="main.java.controller.MainWindowController"
+            stylesheets="@style.css" styleClass="app-bg">
+
+    <!-- ===== SIDEBAR MENU (isi tombol menyesuaikan peran yang login) ===== -->
+    <left>
+        <VBox styleClass="sidebar" spacing="8" prefWidth="220" minWidth="220">
+            <padding><Insets top="22" right="16" bottom="22" left="16"/></padding>
+
+            <Label text="U-RIDE" styleClass="side-brand"/>
+            <Label fx:id="lblUser" text="" styleClass="side-user"/>
+            <Label fx:id="lblRole" text="" styleClass="side-sub"/>
+            <Region prefHeight="18"/>
+
+            <Button fx:id="btnPesan" text="Pesan Ride" onAction="#handlePesan" styleClass="side-btn" maxWidth="Infinity"/>
+            <Button fx:id="btnRiwayat" text="Riwayat Saya" onAction="#handleRiwayat" styleClass="side-btn" maxWidth="Infinity"/>
+            <Button fx:id="btnCustomer" text="Manage Customer" onAction="#handleCustomer" styleClass="side-btn" maxWidth="Infinity"/>
+            <Button fx:id="btnDriver" text="Manage Driver" onAction="#handleDriver" styleClass="side-btn" maxWidth="Infinity"/>
+            <Button fx:id="btnAdmin" text="Manage Admin" onAction="#handleAdmin" styleClass="side-btn" maxWidth="Infinity"/>
+            <Button fx:id="btnPenjualan" text="Manage Penjualan" onAction="#handlePenjualan" styleClass="side-btn" maxWidth="Infinity"/>
+            <Button fx:id="btnPenjualanBaru" text="Data Penjualan" onAction="#handlePenjualanBaru" styleClass="side-btn" maxWidth="Infinity"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+            <Button text="Keluar (Logout)" onAction="#handleLogout" styleClass="side-btn-exit" maxWidth="Infinity"/>
+        </VBox>
+    </left>
+
+    <!-- ===== TAB (halaman dibuka di sini) ===== -->
+    <center>
+        <TabPane fx:id="tabPane" tabClosingPolicy="ALL_TABS"/>
+    </center>
+</BorderPane>

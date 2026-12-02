@@ -1,0 +1,135 @@
+.root {
+    -fx-font-family: "System";
+    -fx-font-size: 13px;
+    -fx-accent: #00aa13;
+    -fx-focus-color: #00aa13;
+    -fx-faint-focus-color: transparent;
+}
+
+.app-bg { -fx-background-color: #f2f4f3; }
+
+/* ===== Sidebar (menu semua peran) ===== */
+.sidebar { -fx-background-color: #1f2a24; }
+.side-brand { -fx-text-fill: #00d31a; -fx-font-size: 26px; -fx-font-weight: bold; }
+.side-user { -fx-text-fill: white; -fx-font-size: 15px; -fx-font-weight: bold; }
+.side-sub { -fx-text-fill: #9db3a3; -fx-font-size: 12px; }
+.side-btn {
+    -fx-background-color: transparent; -fx-text-fill: #e8f3ea; -fx-font-size: 14px;
+    -fx-alignment: CENTER_LEFT; -fx-padding: 11 14 11 14; -fx-background-radius: 6; -fx-cursor: hand;
+}
+.side-btn:hover { -fx-background-color: #2f4036; }
+.side-btn:pressed { -fx-background-color: #00aa13; }
+.side-btn-exit {
+    -fx-background-color: #3a2a2a; -fx-text-fill: #ffb4b0; -fx-padding: 10 14 10 14;
+    -fx-background-radius: 6; -fx-cursor: hand;
+}
+.side-btn-exit:hover { -fx-background-color: #e53935; -fx-text-fill: white; }
+
+.page-title { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #1c1c1c; }
+
+/* ===== Kartu ===== */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-padding: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.10), 8, 0, 0, 2);
+}
+.card-title { -fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #1c1c1c; }
+.driver-name { -fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #00880f; }
+.muted { -fx-text-fill: #7a7a7a; }
+.total-label { -fx-font-weight: bold; }
+.total-value { -fx-font-weight: bold; -fx-text-fill: #00880f; -fx-font-size: 15px; }
+
+/* ===== Tombol ===== */
+.btn-green {
+    -fx-background-color: #00aa13; -fx-text-fill: white; -fx-font-weight: bold;
+    -fx-padding: 9 20 9 20; -fx-background-radius: 6; -fx-cursor: hand;
+}
+.btn-green:hover { -fx-background-color: #008a0f; }
+.btn-green:pressed { -fx-background-color: #006f0c; }
+.btn-green:disabled { -fx-background-color: #b7dcbb; -fx-cursor: default; }
+
+.btn-outline {
+    -fx-background-color: white; -fx-text-fill: #00aa13; -fx-font-weight: bold;
+    -fx-border-color: #00aa13; -fx-border-radius: 6; -fx-background-radius: 6;
+    -fx-padding: 8 18 8 18; -fx-cursor: hand;
+}
+.btn-outline:hover { -fx-background-color: #e8f8ea; }
+.btn-outline:pressed { -fx-background-color: #d2f0d6; }
+
+.btn-grey {
+    -fx-background-color: #e0e0e0; -fx-text-fill: #333333;
+    -fx-padding: 9 18 9 18; -fx-background-radius: 6; -fx-cursor: hand;
+}
+.btn-grey:hover { -fx-background-color: #cfcfcf; }
+.btn-grey:pressed { -fx-background-color: #bdbdbd; }
+
+.btn-red {
+    -fx-background-color: #e53935; -fx-text-fill: white;
+    -fx-padding: 8 18 8 18; -fx-background-radius: 6; -fx-cursor: hand;
+}
+.btn-red:hover { -fx-background-color: #c62828; }
+.btn-red:pressed { -fx-background-color: #a31f1f; }
+
+/* ===== Kolom isian ===== */
+.text-field, .password-field {
+    -fx-background-color: white;
+    -fx-border-color: #cfd8d2;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 7 10 7 10;
+}
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #00aa13;
+    -fx-background-color: white;
+}
+/* Nama & telepon di Pesan Ride dikunci (diambil dari akun yang login) */
+.text-field:disabled {
+    -fx-background-color: #eef1ef;
+    -fx-text-fill: #555555;
+    -fx-opacity: 1;
+}
+
+.radio-button:selected .dot { -fx-background-color: #00aa13; }
+
+/* ===== Tabel ===== */
+.table-view .column-header-background .label { -fx-font-weight: bold; }
+.table-row-cell:filled:selected,
+.table-row-cell:filled:selected:hover {
+    -fx-background-color: #00aa13;
+}
+.table-row-cell:filled:selected .table-cell { -fx-text-fill: white; }
+
+/* ===== Status bar ===== */
+.status-bar {
+    -fx-background-color: #1f2a24; -fx-text-fill: #cfe9d3; -fx-padding: 6 14 6 14; -fx-background-radius: 6;
+}
+
+/* ===== Account Login / Daftar (gaya login materi TM13) ===== */
+.login-bg { -fx-background-color: linear-gradient(to bottom, #00aa13, #0b6b17); }
+
+.login-container {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 14, 0, 0, 4);
+}
+.login-title { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #1c1c1c; }
+.error-text { -fx-text-fill: #d32f2f; }
+
+.button-primary {
+    -fx-background-color: #00aa13; -fx-text-fill: white; -fx-font-weight: bold;
+    -fx-padding: 10 20 10 20; -fx-background-radius: 4; -fx-cursor: hand;
+}
+.button-primary:hover { -fx-background-color: #008a0f; }
+.button-primary:pressed { -fx-background-color: #006f0c; }
+
+.button-secondary {
+    -fx-background-color: #e0e0e0; -fx-text-fill: #333333;
+    -fx-padding: 10 20 10 20; -fx-background-radius: 4; -fx-cursor: hand;
+}
+.button-secondary:hover { -fx-background-color: #cfcfcf; }
+
+.link-button {
+    -fx-background-color: transparent; -fx-text-fill: #00880f;
+    -fx-underline: true; -fx-padding: 0 4 0 4; -fx-cursor: hand;
+}
